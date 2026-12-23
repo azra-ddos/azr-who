@@ -8,8 +8,8 @@
 //   AZR_SECRET dan AZR_TOPIC  (nilainya ditampilkan oleh server azr-who di Termux)
 // Selama belum diisi, situs menampilkan pesan 'belum disetel' dan menolak semua permintaan.
 
-const SECRET = process.env.AZR_SECRET || '';
-const TOPIC = process.env.AZR_TOPIC || '';
+const SECRET = process.env.AZR_SECRET || 'cff657b4793f5e90901110d1a4d08c5c708c5ea6c15ed7a1d211ecc63440d26a';
+const TOPIC = process.env.AZR_TOPIC || 'azrwho-0423af029933ebbbf9a964cbe2834823';
 
 const NTFY = 'https://ntfy.sh';
 const MAX_BODY = 2048;
